@@ -1,7 +1,7 @@
-# Guide
+# Руководство Mind Mentor
 
-Пилот GitHub 01, M7/06. Предназначен только для испытаний.
+Пилот GitHub 01 · M7, выпуск 06.
 
-[Текущий тестовый Core](../core/current.txt)
-
-Руководство размещается в этом каталоге.
+- [Руководство (PDF)](MM_Guide.pdf)
+- [Текущий Core](../core/current.txt)
+- [Архив этого пилота](../versions/m7-r06-link01/MM_Guide.pdf)

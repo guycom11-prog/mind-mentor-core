@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "line": "github-pilot",
+  "status": "candidate",
+  "version": "m7-r06-link01",
+  "manifest": "versions/m7-r06-link01/manifest.json",
+  "core": "core/current.txt",
+  "guide": "guide/MM_Guide.pdf"
+}
