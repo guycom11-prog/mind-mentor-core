@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "version": "m7-r06-link02",
+  "edition": "M7",
+  "release": "06",
+  "pilot": "GitHub 02",
+  "status": "candidate",
+  "line": "github-pilot",
+  "predecessor_edition": "M6",
+  "previous_pilot": "m7-r06-link01",
+  "publication_date": "2026-12-26",
+  "core": {
+    "path": "core.txt",
+    "bytes": 100316,
+    "encoding": "UTF-8",
+    "line_ending": "LF",
+    "sha256": "870371a1d1e3f9758238516a738fa50f79ca6b1eea7c544042f7a85440d5e6cd",
+    "sections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "end_marker": "<!-- END MM CORE M7 -->"
+  },
+  "guide": {
+    "path": "MM_Guide.pdf",
+    "bytes": 83591,
+    "pages": 10,
+    "sha256": "8fc4132bf5b4896d78aa0c018f9f11499c68bf5d03af1ee30a328edc7ce82452"
+  },
+  "changes": [
+    "Ссылка на PDF ведёт к просмотру в GitHub; загрузка по Raw доступна отдельно."
+  ]
+}

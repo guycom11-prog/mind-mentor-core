@@ -1,6 +1,6 @@
 # Mind Mentor
 
-Публичный канал испытаний GitHub. M7, выпуск 06, пилот GitHub 01. Действующий официальный Core пока остаётся на прежнем канале.
+Публичный канал испытаний GitHub. M7, выпуск 06, пилот GitHub 02. Действующий официальный Core пока остаётся на прежнем канале.
 
 ## Подключение
 
@@ -9,8 +9,9 @@
 > Подключи Mind Mentor. Полностью прочитай правила по ссылке. Если текст обрезается, прочитай его последовательно по частям. После полного чтения работай согласно этим правилам. https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/core/current.txt
 
 - [Полный текст Core](https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/core/current.txt)
-- [Руководство пользователя (PDF)](guide/MM_Guide.pdf)
-- [Версия и контрольные суммы](versions/m7-r06-link01/manifest.json)
+- [Открыть руководство пользователя (PDF)](guide/MM_Guide.pdf)
+- [Скачать PDF](https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/guide/MM_Guide.pdf)
+- [Версия и контрольные суммы](versions/m7-r06-link02/manifest.json)
 - [Указатель тестового канала](core/current.json)
 
 Используйте вымышленные данные при проверке. Частные базы и материалы разработки не публикуются здесь.
