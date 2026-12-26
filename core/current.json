@@ -7,5 +7,9 @@
   "core": "core/current.txt",
   "guide": "guide/MM_Guide.pdf",
   "guide_preview_url": "https://guycom11-prog.github.io/mind-mentor-core/guide/MM_Guide.pdf",
-  "guide_download_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/guide/MM_Guide.pdf"
+  "guide_download_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/guide/MM_Guide.pdf",
+  "core_public_file": "MindMentor.txt",
+  "core_public_url": "https://guycom11-prog.github.io/mind-mentor-core/MindMentor.txt",
+  "core_raw_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/MindMentor.txt",
+  "core_legacy_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/core/current.txt"
 }
