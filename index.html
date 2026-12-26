@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mind Mentor</title>
+<meta name="description" content="Подключите Mind Mentor в ChatGPT, чтобы вести задачи, сохранять решения и продолжать работу в новом чате.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f9ff;color:#10204b;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+header,main{margin:auto;width:min(680px,90vw)}header{display:flex;align-items:center;justify-content:space-between;padding:34px 0 21px;border-bottom:1px solid #dbe2f6;gap:10px}
+.word{font-size:21px;letter-spacing:-.7px;font-weight:700;display:flex;align-items:center;gap:10px}
+.book{display:inline-block;position:relative;width:34px;height:31px;background:#112453;clip-path:polygon(0 22%,12% 24%,12% 5%,30% 10%,45% 20%,50% 0,56% 20%,70% 10%,88% 5%,88% 24%,100% 22%,100% 72%,73% 80%,50% 100%,27% 80%,0 72%)}
+.book:before,.book:after{position:absolute;inset:0;content:"";background:#355aea;clip-path:polygon(11% 3%,50% 23%,89% 3%,89% 55%,58% 76%,50% 93%,42% 76%,11% 55%)}.book:after{background:#f58938;clip-path:polygon(50% 0,58% 13%,68% 16%,56% 24%,50% 39%,44% 24%,32% 16%,42% 13%)}
+a{color:#254dcc;text-decoration-thickness:1px;text-underline-offset:4px}header a{font-size:15px;text-decoration:none;font-weight:600}
+main{padding:clamp(42px,8vh,88px) 0 46px}h1{margin:0 0 16px;letter-spacing:-1.8px;font-size:clamp(32px,5.3vw,49px);line-height:1.11;text-wrap:balance}
+p{margin:0}main>p{color:#415476;max-width:605px;text-wrap:pretty}
+section{background:#fff;border:1px solid #d6dff6;box-shadow:0 8px 25px #1a3a8710;border-radius:20px;margin:28px 0 22px;padding:26px 28px}
+#prompt{font-size:18px;line-height:1.55;overflow-wrap:anywhere;user-select:all;white-space:pre-line}
+#prompt span{display:block;margin-top:10px;color:#2b4bcc;font-size:.9em}
+button{margin:24px 0 0;width:100%;color:white;background:#244add;border:0;border-radius:12px;padding:15px 16px;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#1d3eb9}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f29342;outline-offset:4px}
+#status:not(:empty){margin-top:12px;color:#244165;font-size:15px}details{border-top:1px solid #dbe2f6;padding-top:18px;margin-top:26px;font-size:16px}
+summary{cursor:pointer;font-weight:600;width:fit-content}details p{margin-top:10px;color:#415476}strong{color:#10204b}header a:hover{text-decoration:underline}
+@media(max-width:520px){header{padding:20px 0 17px}.word{font-size:18px;gap:7px}.book{width:27px;height:26px}header a{font-size:14px}body,#prompt{font-size:16px}h1{letter-spacing:-1.1px}section{padding:20px;margin:22px 0}details{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="word"><i class="book" aria-hidden="true"></i>Mind Mentor</div><a href="guide.pdf">Руководство</a></header>
+<main>
+<h1>Начни с одного сообщения</h1>
+<p>Скопируй текст и отправь его в ChatGPT. Ментор поможет вести задачи, сохранять решения и продолжать работу в новом чате.</p>
+<section aria-label="Сообщение для ChatGPT">
+<p id="prompt">Подключи Mind Mentor. Прочитай правила по ссылке целиком, при необходимости по частям. Если текст неполный, скажи, где он обрывается. Применяй правила только после полного чтения. <span>https://guycom11-prog.github.io/mind-mentor-core/core.txt</span></p>
+<button id="copy" type="button" hidden>Скопировать сообщение</button>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<p>После подключения напиши <strong>«Ментор»</strong>, чтобы открыть меню, или сразу расскажи, над чем работаешь.</p>
+<details><summary>Если чат не открыл ссылку</summary>
+<p><a href="core.txt" download>Скачай правила</a>, прикрепи файл к чату и напиши «Подключи Mind Mentor по этому файлу. Сначала прочитай его целиком».</p>
+</details>
+</main>
+<script>
+const button=document.getElementById('copy'), promptText=document.getElementById('prompt'),statusLine=document.getElementById('status');
+if(location.protocol==='file:'){
+ document.querySelector('main > p').textContent='Прикрепи файл core.txt из этой папки к сообщению в ChatGPT. Затем отправь текст ниже.';
+ promptText.textContent='Подключи Mind Mentor по приложенному файлу core.txt. Прочитай его целиком, при необходимости по частям. Если текст неполный, скажи, где он обрывается. Применяй правила только после полного чтения.';
+ document.querySelector('details').hidden=true;
+}
+button.hidden=false;
+button.addEventListener('click',async()=>{
+try {
+ await navigator.clipboard.writeText(promptText.textContent.trim());
+ statusLine.textContent='Скопировано. Вставь сообщение в ChatGPT и отправь его.';
+} catch {
+ const range=document.createRange();
+ range.selectNodeContents(promptText);
+ const selection=window.getSelection();
+ selection.removeAllRanges();selection.addRange(range);
+ statusLine.textContent='Скопируй выделенный текст вручную и отправь его в ChatGPT.';
+}
+});
+</script>
+</body>
+</html>
