@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "version": "m7-r06-link04",
+  "edition": "M7",
+  "release": "06",
+  "pilot": "GitHub 04",
+  "status": "candidate",
+  "line": "github-pilot",
+  "predecessor_edition": "M6",
+  "previous_pilot": "m7-r06-link03",
+  "publication_date": "2026-12-26",
+  "core": {
+    "path": "core.txt",
+    "bytes": 100248,
+    "encoding": "UTF-8",
+    "line_ending": "LF",
+    "sha256": "12a1e9c2561a1b36f3e7b4a4873e4681366c2c0abcd06770669bf972faba8dc9",
+    "sections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "end_marker": "<!-- END MM CORE M7 -->"
+  },
+  "guide": {
+    "path": "MM_Guide.pdf",
+    "bytes": 83396,
+    "pages": 10,
+    "sha256": "c8faa5ceb47fe8eb7c601b1c21caf1256b4f5e79b9c0e4ed3d9fcf65e762c910"
+  },
+  "changes": [
+    "Короткий публичный адрес MindMentor.txt через GitHub Pages выбран владельцем как основной для пробного подключения и внесён в Core, PDF и документацию. Оба прямых Raw-адреса сохранены для совместимости и резервного доступа."
+  ]
+}

@@ -2,14 +2,15 @@
   "schema": 1,
   "line": "github-pilot",
   "status": "candidate",
-  "version": "m7-r06-link03",
-  "manifest": "versions/m7-r06-link03/manifest.json",
-  "core": "core/current.txt",
+  "version": "m7-r06-link04",
+  "manifest": "versions/m7-r06-link04/manifest.json",
+  "core": "MindMentor.txt",
   "guide": "guide/MM_Guide.pdf",
   "guide_preview_url": "https://guycom11-prog.github.io/mind-mentor-core/guide/MM_Guide.pdf",
   "guide_download_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/guide/MM_Guide.pdf",
   "core_public_file": "MindMentor.txt",
   "core_public_url": "https://guycom11-prog.github.io/mind-mentor-core/MindMentor.txt",
   "core_raw_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/MindMentor.txt",
-  "core_legacy_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/core/current.txt"
+  "core_legacy_url": "https://raw.githubusercontent.com/guycom11-prog/mind-mentor-core/main/core/current.txt",
+  "core_compatibility_file": "core/current.txt"
 }
