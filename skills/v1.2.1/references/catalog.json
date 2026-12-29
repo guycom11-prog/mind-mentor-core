@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "version": "1.2.1",
+  "scope": "public-mind-mentor-catalog",
+  "categories": [
+    {
+      "id": "psychology",
+      "name": "Психология"
+    },
+    {
+      "id": "course-creation",
+      "name": "Создание образовательных продуктов"
+    }
+  ],
+  "entries": [
+    {
+      "id": "mm-satori",
+      "title": "Поддержка · Satori",
+      "category": "psychology",
+      "source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-satori/SKILL.md",
+      "source_fallback": "https://github.com/guycom11/mind-mentor/blob/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-satori/SKILL.md",
+      "revision": "19140894d527c4fc8c6cf7100ac4758610a5ba32",
+      "blob": "1c598f5670403e360d7ae065df518dc84603dc55",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "license_source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-satori/LICENSE",
+      "notice": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-satori/NOTICE.md",
+      "dependency": "text-only",
+      "origin": "Текстовая адаптация Mind Mentor, исходный проект указан в upstream_attribution; лицензия и изменения приведены в файлах.",
+      "scope": "catalog",
+      "clinical_validation": false,
+      "upstream_attribution": [
+        "https://github.com/MetcalfSolutions/Satori/tree/3f4d784c0589dad32660e618cd585d869fc3e91b"
+      ],
+      "public_distribution": "public",
+      "benefit": "Спокойно обсудить переживание и понять, что задело."
+    },
+    {
+      "id": "mm-cognitive-toolkit",
+      "title": "Мысли и эмоции · Cognitive Toolkit",
+      "category": "psychology",
+      "source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-cognitive-toolkit/SKILL.md",
+      "source_fallback": "https://github.com/guycom11/mind-mentor/blob/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-cognitive-toolkit/SKILL.md",
+      "revision": "19140894d527c4fc8c6cf7100ac4758610a5ba32",
+      "blob": "337684f8e6399c68fbb5b52c016653effdd2d532",
+      "version": "1.0.0",
+      "license": "MIT",
+      "license_source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-cognitive-toolkit/LICENSE",
+      "dependency": "text-only",
+      "origin": "Текстовая адаптация Mind Mentor, исходный проект указан в upstream_attribution; лицензия и изменения приведены в файлах.",
+      "scope": "catalog",
+      "clinical_validation": false,
+      "upstream_attribution": [
+        "https://github.com/glebis/claude-cognitive-toolkit/tree/b402879c07aac6c86b81644375a61d24439ec780"
+      ],
+      "public_distribution": "public",
+      "benefit": "Разобрать мысль, эмоцию или повседневную реакцию с помощью добровольной практики."
+    },
+    {
+      "id": "mm-nvc",
+      "title": "Отношения · NVC",
+      "category": "psychology",
+      "source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-nvc/SKILL.md",
+      "source_fallback": "https://github.com/guycom11/mind-mentor/blob/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-nvc/SKILL.md",
+      "revision": "19140894d527c4fc8c6cf7100ac4758610a5ba32",
+      "blob": "47eb72d6f470b21a51338f8d1ff3dff3d311aace",
+      "version": "1.0.0",
+      "license": "MIT",
+      "license_source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-nvc/LICENSE",
+      "dependency": "text-only",
+      "origin": "Текстовая адаптация Mind Mentor, исходный проект указан в upstream_attribution; лицензия и изменения приведены в файлах.",
+      "scope": "catalog",
+      "clinical_validation": false,
+      "upstream_attribution": [
+        "https://github.com/ayi-ai/ayi-nonviolent-communication/tree/edd2d077367978a462ec1a94ec440bc34014ae2b"
+      ],
+      "public_distribution": "public",
+      "benefit": "Подготовить просьбу, отказ или обозначение границы в безопасном общении."
+    },
+    {
+      "id": "mm-stress",
+      "title": "Стресс",
+      "category": "psychology",
+      "source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-stress/SKILL.md",
+      "source_fallback": "https://github.com/guycom11/mind-mentor/blob/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-stress/SKILL.md",
+      "revision": "19140894d527c4fc8c6cf7100ac4758610a5ba32",
+      "blob": "3c0848248284d043c1eb254e89e2dc49691b5cf2",
+      "version": "1.0.0",
+      "license": "Разрешено чтение и применение в Mind Mentor; отдельная открытая лицензия на перераспространение не заявлена.",
+      "license_source": "https://raw.githubusercontent.com/guycom11/mind-mentor/19140894d527c4fc8c6cf7100ac4758610a5ba32/skills/v1.0.0/methods/mm-stress/TERMS.txt",
+      "dependency": "text-only",
+      "origin": "Самостоятельный текст Mind Mentor; ссылки на ВОЗ — методические ориентиры, не утверждение авторства или клинической оценки ВОЗ.",
+      "scope": "catalog",
+      "clinical_validation": false,
+      "upstream_attribution": [
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/publications/i/item/9789240003927"
+      ],
+      "public_distribution": "public",
+      "benefit": "Сориентироваться при перегрузке и определить ближайший безопасный шаг."
+    },
+    {
+      "id": "mm-course-creator",
+      "title": "Course Creator · Создание видеокурса",
+      "category": "course-creation",
+      "revision": "same-catalog-revision",
+      "source_path": "skills/v1.2.0/methods/course-creator/SKILL.md",
+      "terms_path": "skills/v1.2.0/methods/course-creator/TERMS.txt",
+      "version": "2.0.0",
+      "license": "Условия EraMemory и upstream MIT / CC BY 4.0 приведены в TERMS.txt",
+      "dependency": "text-only",
+      "scope": "catalog",
+      "public_distribution": "public",
+      "origin": "Текстовая адаптация трёх проверенных методических источников; условия, ревизии и изменения указаны в TERMS.txt.",
+      "benefit": "Создать авторский видеокурс в записи или видеокурс с сопровождением: программа, уроки, предложение, сообщество и запуск.",
+      "resource_paths": [
+        "skills/v1.2.0/methods/course-creator/references/product.md",
+        "skills/v1.2.0/methods/course-creator/references/curriculum.md",
+        "skills/v1.2.0/methods/course-creator/references/teaching.md"
+      ],
+      "upstream_attribution": [
+        "https://github.com/BenAIOS/benai-skills/tree/7ca1bccdd56cede6c2113a8aeabc703c0b380979/shared-skills/course-creator",
+        "https://github.com/scibly-dev/skills/tree/bbed194ef880cbf308f6b6c8b025d2f3a928d9d3",
+        "https://github.com/trinarimmer-stack/id-skills-for-claude/tree/bd0f58ae827f0eb2934201ca5ceff5d4c06cb7e8"
+      ]
+    }
+  ]
+}
