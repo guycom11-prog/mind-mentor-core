@@ -1,0 +1,418 @@
+{
+  "format": 1,
+  "id": "mm-resources",
+  "version": "1.0.0",
+  "scope": "public-eramemory-resources",
+  "categories": [
+    {
+      "id": "psychology",
+      "name": "Психология"
+    },
+    {
+      "id": "course-creation",
+      "name": "Создание образовательных продуктов"
+    },
+    {
+      "id": "video-production",
+      "name": "Видео и видеопроизводство"
+    },
+    {
+      "id": "design-branding",
+      "name": "Дизайн и брендинг"
+    },
+    {
+      "id": "marketing-social",
+      "name": "Маркетинг и социальные сети"
+    },
+    {
+      "id": "books-ideas",
+      "name": "Книги и идеи для развития"
+    }
+  ],
+  "entries": [
+    {
+      "id": "resource-edinburgh-online-course-video",
+      "title": "How to Create Video for Online Courses",
+      "kind": "course",
+      "author": "Educational Design and Engagement, University of Edinburgh",
+      "source": "https://open.ed.ac.uk/how-to-create-video-for-online-courses/",
+      "edition": "Публичный указатель OER; отдельные ролики не просмотрены",
+      "categories": [
+        "course-creation",
+        "video-production"
+      ],
+      "topics": [
+        "образовательное видео",
+        "съёмка",
+        "монтаж"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-video-production",
+        "mm-course-creator"
+      ],
+      "related_methods": [
+        {
+          "skill_id": "mm-video-production",
+          "internal_id": "online-course-video.md"
+        },
+        {
+          "skill_id": "mm-course-creator",
+          "internal_id": "teaching.md"
+        }
+      ],
+      "benefit": "Изучить подготовку сценария, раскадровку, съёмку и монтаж образовательного видео",
+      "access": "public-description-and-free-course-link",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Указатель открытого образовательного ресурса; лицензия каждого материала проверяется отдельно, не переносить целый курс.",
+      "distribution": "link-only"
+    },
+    {
+      "id": "resource-who-psychological-first-aid",
+      "title": "Psychological first aid: Guide for field workers",
+      "kind": "guide",
+      "author": "World Health Organization",
+      "source": "https://www.who.int/publications/i/item/9789241548205",
+      "edition": "2011-10-02, ISBN 9789241548205",
+      "categories": [
+        "psychology"
+      ],
+      "topics": [
+        "психологическая поддержка",
+        "кризис"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-stress"
+      ],
+      "related_methods": [],
+      "benefit": "Профессиональные ориентиры гуманной практической поддержки после кризисных событий.",
+      "access": "public-description-and-download-link",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Ссылка на официальную публикацию; условия конкретного издания проверять перед дальнейшим использованием. Полный текст не включён.",
+      "distribution": "link-only",
+      "limits": "Для ознакомления людей, оказывающих помощь; не протокол психотерапии или самостоятельного разрешения кризиса ИИ. Не задерживать срочную помощь; не проводить диагностику."
+    },
+    {
+      "id": "resource-who-doing-what-matters-stress",
+      "title": "Doing What Matters in Times of Stress: An Illustrated Guide",
+      "kind": "guide",
+      "author": "World Health Organization",
+      "source": "https://www.who.int/publications/i/item/9789240003927",
+      "edition": "2020-04-29, ISBN 9789240003927",
+      "categories": [
+        "psychology"
+      ],
+      "topics": [
+        "стресс",
+        "самопомощь"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-stress"
+      ],
+      "related_methods": [],
+      "benefit": "Знакомство с практиками самопомощи при стрессе.",
+      "access": "public-description-and-download-link",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Ссылка на официальную публикацию; условия конкретного языка/издания проверять. Полный текст и аудио не включены.",
+      "distribution": "link-only",
+      "limits": "Не заменяет медицинскую или психологическую помощь; чтение не разрешает навязывать упражнение."
+    },
+    {
+      "id": "resource-meta-instagram-stories",
+      "title": "How to use Instagram Stories to market your business",
+      "kind": "course",
+      "author": "Meta for Business",
+      "source": "https://en-gb.facebook.com/business/learn/lessons/instagram-stories",
+      "edition": "Обновляемая страница, дата издания не установлена",
+      "categories": [
+        "marketing-social",
+        "design-branding"
+      ],
+      "topics": [
+        "Instagram",
+        "Stories",
+        "контент"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-social-media-designer",
+        "mm-social-media-manager",
+        "mm-copywriter"
+      ],
+      "related_methods": [
+        {
+          "skill_id": "mm-social-media-designer",
+          "internal_id": "stories.md"
+        },
+        {
+          "skill_id": "mm-social-media-manager",
+          "internal_id": "format-script.md"
+        },
+        {
+          "skill_id": "mm-copywriter",
+          "internal_id": "social-copy.md"
+        }
+      ],
+      "benefit": "Знакомство с форматами Stories, шаблонами и взаимодействием с аудиторией.",
+      "access": "public-description",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Публичная страница Meta; не подтверждена открытая лицензия на копирование курса, только ссылка.",
+      "distribution": "link-only"
+    },
+    {
+      "id": "resource-meta-reels-creative",
+      "title": "Apply creative best practices for reels",
+      "kind": "course",
+      "author": "Meta for Business",
+      "source": "https://www.facebook.com/business/learn/lessons/create-fb-ig-reels",
+      "edition": "Обновляемая страница, дата издания не установлена",
+      "categories": [
+        "marketing-social",
+        "video-production",
+        "design-branding"
+      ],
+      "topics": [
+        "Reels",
+        "короткое видео"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-social-media-manager",
+        "mm-social-media-designer",
+        "mm-video-production"
+      ],
+      "related_methods": [
+        {
+          "skill_id": "mm-social-media-manager",
+          "internal_id": "format-script.md"
+        },
+        {
+          "skill_id": "mm-social-media-designer",
+          "internal_id": "reels-covers.md"
+        },
+        {
+          "skill_id": "mm-video-production",
+          "internal_id": "editing.md"
+        }
+      ],
+      "benefit": "Изучение принципов короткого видео и визуального повествования.",
+      "access": "public-description",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Публичная страница Meta; не подтверждена открытая лицензия на копирование, только ссылка.",
+      "distribution": "link-only"
+    },
+    {
+      "id": "resource-meta-instagram-posts",
+      "title": "How to create and plan for engaging Instagram posts",
+      "kind": "course",
+      "author": "Meta for Business",
+      "source": "https://www.facebook.com/business/learn/lessons/make-ig-posts",
+      "edition": "Обновляемая страница, дата издания не установлена",
+      "categories": [
+        "marketing-social",
+        "design-branding"
+      ],
+      "topics": [
+        "Instagram",
+        "публикации",
+        "карусели"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-social-media-designer",
+        "mm-social-media-manager",
+        "mm-copywriter"
+      ],
+      "related_methods": [
+        {
+          "skill_id": "mm-social-media-designer",
+          "internal_id": "carousels.md"
+        },
+        {
+          "skill_id": "mm-social-media-manager",
+          "internal_id": "content-plan.md"
+        },
+        {
+          "skill_id": "mm-copywriter",
+          "internal_id": "social-copy.md"
+        }
+      ],
+      "benefit": "Планирование и создание публикаций, каруселей и визуального контента.",
+      "access": "public-description",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Публичная страница Meta; только ссылка, открытая лицензия на копирование не подтверждена.",
+      "distribution": "link-only"
+    },
+    {
+      "id": "resource-adobe-product-labels",
+      "title": "How to design for product labels",
+      "kind": "guide",
+      "author": "Adobe Express",
+      "source": "https://www.adobe.com/express/learn/blog/how-design-product-labels",
+      "edition": "Указанная дата на странице 03/10/2025 (формат даты источника)",
+      "categories": [
+        "design-branding"
+      ],
+      "topics": [
+        "этикетки",
+        "упаковка"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-packaging-label-designer",
+        "mm-graphic-designer",
+        "mm-brand-guidelines"
+      ],
+      "related_methods": [
+        {
+          "skill_id": "mm-packaging-label-designer",
+          "internal_id": "label-design.md"
+        },
+        {
+          "skill_id": "mm-graphic-designer",
+          "internal_id": "composition.md"
+        },
+        {
+          "skill_id": "mm-brand-guidelines",
+          "internal_id": "applications.md"
+        }
+      ],
+      "benefit": "Изучение композиции, иерархии и практических аспектов этикетки.",
+      "access": "public-description",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Публичная статья; права на шаблоны/изображения отдельно, не копировать. Не нормативный источник косметической маркировки.",
+      "distribution": "link-only"
+    },
+    {
+      "id": "resource-gs1-barcode-quality",
+      "title": "What should I check to ensure good quality barcodes?",
+      "kind": "reference",
+      "author": "GS1",
+      "source": "https://support.gs1.org/support/solutions/articles/43000734141",
+      "edition": "Страница изменена 2024-08-30",
+      "categories": [
+        "design-branding"
+      ],
+      "topics": [
+        "этикетки",
+        "штрихкод",
+        "печать"
+      ],
+      "entry_points": [
+        "skills",
+        "learning"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [
+        "mm-packaging-label-designer"
+      ],
+      "related_methods": [
+        {
+          "skill_id": "mm-packaging-label-designer",
+          "internal_id": "prepress.md"
+        }
+      ],
+      "benefit": "Справочный список факторов читаемости штрихкода перед печатью.",
+      "access": "public-description",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Публичная справочная статья; только ссылка, условия использования спецификаций и стандартов проверять отдельно.",
+      "distribution": "link-only",
+      "limits": "Не заменяет требования конкретного штрихкода, типографии и реальное сканирование."
+    },
+    {
+      "id": "resource-gutenberg-meditations-2680",
+      "title": "Meditations",
+      "kind": "book",
+      "author": "Marcus Aurelius; Project Gutenberg",
+      "source": "https://www.gutenberg.org/ebooks/2680",
+      "edition": "Project Gutenberg eBook #2680, последнее обновление указателя 2026-07-13",
+      "categories": [
+        "books-ideas"
+      ],
+      "topics": [
+        "философия",
+        "развитие",
+        "книги"
+      ],
+      "entry_points": [
+        "learning",
+        "books-ideas"
+      ],
+      "audiences": [
+        "human",
+        "ai"
+      ],
+      "related_skill_ids": [],
+      "related_methods": [],
+      "benefit": "Знакомство с классической философской книгой, обсуждение лично значимых идей.",
+      "access": "public-description-and-free-reading-link",
+      "status": "description-verified",
+      "description_checked_on": "2026-12-30",
+      "rights": "Указатель сообщает public domain in USA; местный статус и условия конкретного издания проверять. Только ссылка, полный текст не включён.",
+      "distribution": "link-only",
+      "limits": "Философская книга, не медицинская или психологическая методика."
+    }
+  ]
+}
